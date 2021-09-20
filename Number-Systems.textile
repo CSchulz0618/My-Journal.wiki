@@ -1,0 +1,9 @@
+Binary - 1 and 0 - Binary is in base 2 meaning every number is 2^ of something
+Example Here: 1010 1110
+Every Each digit in binary is called a bit, 4 bits is called a nibble and 8 bits is called a byte
+
+Octal - 0-7 - Octal is in base 8 an example is 0, 1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13, 14, 15, 16, 17, 20
+
+Decimal - 0-9 - Decimal is in base 10 it is the normal system we use to count numbers
+
+HexaDecimal - 0-16 - HexaDecimal is in base 16 it is 0-9 then A-F to get to 15 then 16 would be 10 in hex for example 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F, 10
