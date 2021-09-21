@@ -1,0 +1,16 @@
+Internal Data Buses - Data Buses that are used to transport information around the CPU.
+
+External Data Buses - Data Buses that are used to connect to outside resources like a connection between a Computer and a Keyboard or even Printer and Hard Drives (USBs and others)
+
+L1 Cache - Cache Memory Integrated into the processor.
+L2 Cache - Cache in processor packaging, but not part of the CPU.
+L3 Cache - Usually in more powerful processors (not all) and can be located either in CPU housing or on the motherboard.
+
+Clocking:
+
+* The motherboard generates a clock signal that is used to control the transfer of 1s and 0s to and from the processor.
+* It is measured in Hertz (Hz) however it is now measured in Gigahertz (GHz)
+Clock Cycle - The point of which the wave starts to which it ends to then repeat again.
+
+The heat that CPUs produce prevents us from increasing the clock speed so the manufacturers have to find creative ways to cool it down so it can handle faster speeds.
+
