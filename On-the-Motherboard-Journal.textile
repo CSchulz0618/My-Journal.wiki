@@ -21,3 +21,12 @@ The heat that CPUs produce prevents us from increasing the clock speed so the ma
 GPU - Graphics card used to take stress off the CPU so it doesn't have to worry about video
 
 Overclocking - changing the front side bus speed and/or multiplier to boost CPU and system speed. (Not Good)
+
+Guiding Questions:
+The chapter portrays pipelines as an unquestioned benefit, but can you think of any downsides to pipelining, or any scenarios where pipelining may not be effective?
+
+Piplining increases latency and could be bad, also piplining can be complex
+
+Consider the tasks you typically use your personal computer for. Would you benefit more from increasing the amount of cache/RAM (faster access, but more expensive) or disk storage (slower, but cheaper)?
+
+I would benefit from increasing my RAM/cache because I use my system for gaming and it could be really intensive on the system
