@@ -1,6 +1,10 @@
+Buses:
+
 Internal Data Buses - Data Buses that are used to transport information around the CPU.
 
 External Data Buses - Data Buses that are used to connect to outside resources like a connection between a Computer and a Keyboard or even Printer and Hard Drives (USBs and others)
+
+Caches:
 
 L1 Cache - Cache Memory Integrated into the processor.
 L2 Cache - Cache in processor packaging, but not part of the CPU.
@@ -14,3 +18,6 @@ Clock Cycle - The point of which the wave starts to which it ends to then repeat
 
 The heat that CPUs produce prevents us from increasing the clock speed so the manufacturers have to find creative ways to cool it down so it can handle faster speeds.
 
+GPU - Graphics card used to take stress off the CPU so it doesn't have to worry about video
+
+Overclocking - changing the front side bus speed and/or multiplier to boost CPU and system speed. (Not Good)
