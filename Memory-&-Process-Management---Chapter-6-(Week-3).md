@@ -98,3 +98,4 @@ The primary objective of scheduling is to improve system performance. Various ob
 > Even though a low priority process may be holding a key resource, the process may be in demand by high priority processes. If the resource is not perceptible, then the scheduling mechanism should give the process better treatment than it would ordinarily receive so that the process will release the key resource sooner. 
 * Degrade gracefully under heavy loads
 > A scheduling mechanism should not collapse under heavy system load. Either it should prevent excessive loading by not allowing new processes to be created when the load is heavy or it should provide service to the heavier load by providing a moderately reduced level of service to all processes. 
+
