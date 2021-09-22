@@ -99,3 +99,19 @@ The primary objective of scheduling is to improve system performance. Various ob
 * Degrade gracefully under heavy loads
 > A scheduling mechanism should not collapse under heavy system load. Either it should prevent excessive loading by not allowing new processes to be created when the load is heavy or it should provide service to the heavier load by providing a moderately reduced level of service to all processes. 
 
+# Chapter 6
+
+RAM:
+* DRAM - less expensive but slower, 1s and 0s are periodically rewritten. Charge in the DRAM that represents information, leaks out.
+* SRAM - also known as cache memory - holds the most frequently used data so the CPU does not turn to retrieve the data from the DRAM
+![](https://learning.oreilly.com/api/v2/epubs/urn:orm:book:9780134393193/files/graphics/06fig02.jpg)
+![](https://learning.oreilly.com/api/v2/epubs/urn:orm:book:9780134393193/files/graphics/06fig07.jpg)
+
+# Guiding Questions
+1. Have you ever had issues with a program using excessive amounts of memory or disk space and slowing down your computer? If so, how did you identify and solve the problem?
+
+Yes and the way I check is I go to task manager and see what is using the most and if it is a browser then I close some tabs and conserve space.
+
+2. Talk about your experience with using flash memory (for example, USB flash drives) in the past. Do you think making hard drives out of flash memory rather than spinning disks would be a good decision? (We'll be discussing drives like this in more detail in a couple of weeks!)
+
+I have use USB Flash Drives all the time to store things for certain subjects like I have a specific USB for Engineering files and I have another one with an install of windows to use it as a boot drive to a new PC. I think it would be better because they are faster unfortunately they don't store as much kinda like Solid State Drives.
