@@ -29,3 +29,74 @@ Index entries point to index blocks as opposed to data blocks. holds  15  index 
 ## Inverted Allocation
 Allocates a disk block by hashing the file block content to a disk block location.
 ![image](https://user-images.githubusercontent.com/90477092/134985518-d33bf155-9608-44f1-af03-1af94cd92643.png)
+
+# Secondary Storage
+### Introduction
+* Main memory is usually too small to store all needed programs and data permanently.
+* Main memory is a volatile storage device that loses its contents when power is turned off or lost. 
+The main requirement of secondary storage is thus to be able to hold a very large amount of data permanently.
+
+### Disk Structure
+* Each platter is divided into several tracks.
+* Each track has several sectors. 
+* Each platter has two surfaces. 
+* A cylinder is the set of tracks, which are at the same track position on all disk surfaces. 
+* The numbers of bytes/sector,  tracks/platter, and sectors/track vary among disk types.
+* To access a  sector one must know the drive number,  track/cylinder,  surface, and sector.
+* A sector is the smallest data section that can be read/written to on a block device.
+
+### Disk Performance Parameters
+The operating system is responsible for using hardware efficiently
+Disk Bandwidth - the total number of bytes transferred, divided by the total time between the first request for service and the completion of the last transfer.
+The read/write heads are moved to the correct track (seek time).
+* They are electronically switched to the correct surface. 
+* They wait for the correct sector to rotate beneath the heads (latency time). 
+* No seek time is required when accessing tracks in the same cylinder.
+
+### Calculating Access Time
+* Seek Time - Time taken to move the read/write head to the required track/cylinder (includes start-up and settle-down times). Average seek times are 5-10ms.
+* Latency time - The time taken for the disk to spin around so that the required sector is under the head. Hard disks range in rotation speeds from 5,400 –10,000+rpm (10,000 rpm => one rev. per 6ms). So their average latency time is 3ms. Floppy disks range from 300 – 600 rpm and their average latency time is in the range of 100 – 200 ms.
+* Transfer time - Time taken to perform the data transfer between disk and main memory.
+
+### Disk Space Management
+- Allocating disk space by the block will always result in some internal fragmentation.
+* Efficient utilization of disk space.
+* Speed of access to files. 
+
+### Free Space List
+The disk manager must keep track of this free space list. There are three ways in which this free space list can be implemented: 
+
+### Bit Map or Bit Vector
+Each disk block is represented by one bit. 1 indicates ‘occupied’, 0 indicates ‘free’. So if only blocks 2, 3, 4, & 5 were free, the bit vector would be 11000011111
+
+### Linked List
+???
+
+### Free Sequence List
+???
+## Disk Space Allocation Methods
+???
+### Contiguous Allocation
+???
+### Chained (Linked) Allocation
+???
+### Indexed Allocation
+???
+### Disk Scheduling
+* First Come First Serve (FCFS) - The I/O requests are served in the order in which they reach.
+* Shortest-Seek-Time-First (SSTF) - Selects the request with the minimum seek time from the current head position.
+* SCAN  Scheduling - The disk arm starts at one end of the disk, and moves toward the other end, servicing requests until it gets to the other end of the disk, where the head movement is reversed and servicing continues.
+* Circular-Scan (C-Scan) - The head moves from one end of the disk to the other, servicing requests as it goes. When it reaches the other end, however,  it immediately returns to the beginning of the disk, without servicing any requests on the return trip.
+* Circular-Look (C-Look) - Arm only goes as far as the last request in each direction, then reverses direction immediately, without first going all the way to the end of the disk. 
+
+# Chapter 7 Readings
+
+### Cloud Storage - A ton of hard drives, servers, and other devices in a remote location somewhere.
+### Hard Drive - Hard drives store more data than flash drives and move data faster than tape drives.
+
+## Magnetic Hard Drive Geometry
+* Each platter typically holds data on both sides and has two read/write heads, one for the top and one for the bottom. The read/write heads float on a cushion of air without touching the platter surface. Data is written by using electromagnetism. 
+* Magnetic hard drives typically have two motors—one to turn the platters and one to move the read/write heads.
+* A hard drive spins at different rotational rates called revolutions per minute (RPMs). Common speeds are 5400, 7200, 10,000, and 15,000 RPM. The faster the RPM the faster transfer rate.  
+* If a read/write head touches the platter, a head crash occurs. This is sometimes called HDI (head-to-disk interference), and it can damage the platters or the read/write head, causing corrupt data.
+* Another important concept is mean time between failures (MTBF)—the average number of hours before a drive is likely to fail. Mechanical hard drives do fail and that is why it is so important to back up data.
