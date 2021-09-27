@@ -21,4 +21,10 @@ Uses an index to directly track the file block locations.
 ### Cons: Although indexed allocation provides fast disk location lookups for random accesses, file blocks may be scattered all over the disk.    A  file system needs to provide additional mechanisms to ensure that disk blocks are grouped together for good performance (e.g., disk defragmenter). 
 
 ## Multilevel Indexed Allocation
-Index entries point to index blocks as opposed to data blocks.
+Index entries point to index blocks as opposed to data blocks. holds  15  index pointers.    The first  12  pointers point to data blocks. The  13th pointer points to a single indirect block, which contains 1,024 additional pointers to data blocks.  The 14th pointer in the file header points to a double indirect block, which contains 1,024 pointers to single indirect blocks. The 15thpointer points to a triple indirect block, which contains 1,024 pointers to double indirect blocks.
+### Pros: Optimized for both small and large files.
+### Cons: Accessing a data block under the triple indirect block involves multiple disk accesses—one disk access for the triple indirect block, another for the double indirect block, and yet another for the single indirect block before accessing the actual data block.
+![image](https://user-images.githubusercontent.com/90477092/134984214-868b6465-f8e0-421f-805d-e9aa14ea3725.png)
+
+## Inverted Allocation
+Allocates a disk block by hashing the file block content to a disk block location.
