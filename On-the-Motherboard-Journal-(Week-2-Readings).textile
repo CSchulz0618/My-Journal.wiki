@@ -30,3 +30,5 @@ Piplining increases latency and could be bad, also piplining can be complex
 Consider the tasks you typically use your personal computer for. Would you benefit more from increasing the amount of cache/RAM (faster access, but more expensive) or disk storage (slower, but cheaper)?
 
 I would benefit from increasing my RAM/cache because I use my system for gaming and it could be really intensive on the system
+
+Source: https://learning.oreilly.com/library/view/complete-comptia-a/9780134393193/ch03.html#ch03lev1sec1
