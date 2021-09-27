@@ -28,3 +28,4 @@ Index entries point to index blocks as opposed to data blocks. holds  15  index 
 
 ## Inverted Allocation
 Allocates a disk block by hashing the file block content to a disk block location.
+![image](https://user-images.githubusercontent.com/90477092/134985518-d33bf155-9608-44f1-af03-1af94cd92643.png)
