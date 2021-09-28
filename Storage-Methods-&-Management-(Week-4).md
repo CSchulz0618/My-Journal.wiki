@@ -117,3 +117,11 @@ Press Image, and then press Image and press Image. You can add a /V switch to th
 * Hibernation affects disk space - Whenever you put your computer in hibernate mode, information in RAM is stored temporarily on the hard drive. This requires free hard drive space.
 
 ![image](https://user-images.githubusercontent.com/90477092/135002382-801166da-70cf-4d6f-820f-57f8431b720e.png)
+
+## Guiding Questions
+
+* Have you used cloud storage in the past? Do you prefer local or cloud storage of your data? Explain your answer.
+> I have used cloud storage and I like it a lot because it is convenient however I don't trust them that much but I do use google drive sometimes for documents. I have local storage as well, on external hard drives and prefer using local storage and usually avoid using cloud unless I have to or want to transfer a file quickly.
+
+* Do you think adding more platters to a hard drive increases or decreases its mean time between failures (MBTF)?
+> I think more platters would increase its MBTF because there would be more platters to fail, unless it could transfer the data between platters when one of them fails then I think it would decrease its MBTF.
