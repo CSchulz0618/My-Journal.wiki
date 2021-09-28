@@ -52,7 +52,7 @@ The read/write heads are moved to the correct track (seek time).
 * They are electronically switched to the correct surface. 
 * They wait for the correct sector to rotate beneath the heads (latency time). 
 * No seek time is required when accessing tracks in the same cylinder.
-
+* Cache helps to speed up data-writing processes by virtually fooling the rest of the computer. A hard drive will take data into its cache and begin writing it. Instead of waiting to write all the data onto the platters, the HDD signals the computer that it did.
 ### Calculating Access Time
 * Seek Time - Time taken to move the read/write head to the required track/cylinder (includes start-up and settle-down times). Average seek times are 5-10ms.
 * Latency time - The time taken for the disk to spin around so that the required sector is under the head. Hard disks range in rotation speeds from 5,400 –10,000+rpm (10,000 rpm => one rev. per 6ms). So their average latency time is 3ms. Floppy disks range from 300 – 600 rpm and their average latency time is in the range of 100 – 200 ms.
