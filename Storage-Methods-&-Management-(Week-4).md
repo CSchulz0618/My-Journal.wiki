@@ -44,7 +44,7 @@ The main requirement of secondary storage is thus to be able to hold a very larg
 * The numbers of bytes/sector,  tracks/platter, and sectors/track vary among disk types.
 * To access a  sector one must know the drive number,  track/cylinder,  surface, and sector.
 * A sector is the smallest data section that can be read/written to on a block device.
-
+* A cluster is a group of sectors within a disk and is the grouping by which disk files are organized.
 ### Disk Performance Parameters
 The operating system is responsible for using hardware efficiently
 Disk Bandwidth - the total number of bytes transferred, divided by the total time between the first request for service and the completion of the last transfer.
