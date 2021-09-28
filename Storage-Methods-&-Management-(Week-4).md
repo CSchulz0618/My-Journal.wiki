@@ -109,3 +109,11 @@ Each disk block is represented by one bit. 1 indicates ‘occupied’, 0 indicat
 * PATA is the older IDE/EIDE type, which uses a 40-pin cable that connects the hard drive to an adapter or the motherboard and transfers 16 bits of data at a time. 
 * SATAs usually come with 1.5Gb/s, 3Gb/s, 6Gb/s.
 Partitioning - allows a drive letter to be assigned to one or more parts of the hard drive.
+![image](https://user-images.githubusercontent.com/90477092/135001996-3c08edb4-6322-4b97-9d06-d2b7894fcfd8.png)
+### How to convert partitions
+Use the convert program in Windows to convert a FAT16, FAT32, or exFAT partition to NTFS without loss of data. Access a command prompt window. Type the following command: convert x: /fs:ntfs where x is the drive letter of the partition being converted to NTFS.
+Press Image, and then press Image and press Image. You can add a /V switch to the end of the command for a more verbose operation mode.
+* A Windows system partition is the partition on the hard drive that holds the hardware-specific files needed to load the operating system. A Windows boot partition is the partition on the hard drive that contains the operating system. 
+* Hibernation affects disk space - Whenever you put your computer in hibernate mode, information in RAM is stored temporarily on the hard drive. This requires free hard drive space.
+
+![image](https://user-images.githubusercontent.com/90477092/135002382-801166da-70cf-4d6f-820f-57f8431b720e.png)
