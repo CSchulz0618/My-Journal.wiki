@@ -96,7 +96,16 @@ Each disk block is represented by one bit. 1 indicates ‘occupied’, 0 indicat
 
 ## Magnetic Hard Drive Geometry
 * Each platter typically holds data on both sides and has two read/write heads, one for the top and one for the bottom. The read/write heads float on a cushion of air without touching the platter surface. Data is written by using electromagnetism. 
+![image](https://user-images.githubusercontent.com/90477092/135000087-ac43655f-5dba-440a-a9d6-3373d096db52.png)
 * Magnetic hard drives typically have two motors—one to turn the platters and one to move the read/write heads.
-* A hard drive spins at different rotational rates called revolutions per minute (RPMs). Common speeds are 5400, 7200, 10,000, and 15,000 RPM. The faster the RPM the faster transfer rate.  
+* A hard drive spins at different rotational rates called revolutions per minute (RPMs). Common speeds are 5400, 7200, 10,000, and 15,000 RPM. The faster the RPM the faster the transfer rate.  
 * If a read/write head touches the platter, a head crash occurs. This is sometimes called HDI (head-to-disk interference), and it can damage the platters or the read/write head, causing corrupt data.
 * Another important concept is mean time between failures (MTBF)—the average number of hours before a drive is likely to fail. Mechanical hard drives do fail and that is why it is so important to back up data.
+* Tracks are numbered starting with the outermost track, which is called track 0. One corresponding track on all surfaces of a hard drive is a cylinder. For example, cylinder 0 consists of all track 0s; all of the track 1s comprise cylinder 1, and so on. A track is a single circle on one platter. A cylinder is the same track on all platters. 
+
+## Solid State Drives
+
+* SSDs are storage devices that use DRAM (older ones) or nonvolatile flash memory (newer ones) technologies instead of hard drive technologies. SSDs eliminate the number one cause of hard drive failure: moving parts. SSDs typically use flash memory and can therefore be low heat-producing, reliable, quiet, secure, long-lasting, and fast. SSDs are installed in laptops and desktop models as internal and external units. SSDs are common in tablets and some mobile devices. They are also used in environments such as temperature extremes or where the drive might be jolted. SSDs can be used in conjunction with mechanical hard drive storage. 
+* PATA is the older IDE/EIDE type, which uses a 40-pin cable that connects the hard drive to an adapter or the motherboard and transfers 16 bits of data at a time. 
+* SATAs usually come with 1.5Gb/s, 3Gb/s, 6Gb/s.
+Partitioning - allows a drive letter to be assigned to one or more parts of the hard drive.
