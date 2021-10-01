@@ -167,3 +167,28 @@
 
 # Motherboard and Associated Component Design
 
+Processor technology length is measured in nanometers. A nanometer is 0.000000001 in length (1 × 10^-9). The most important design consideration for memory is to take advantage of dual-, triple-, and quad-channeling when possible. Ensure that the DIMMs and SO-DIMMS are purchased together and installed according to the recommendations set forth in the motherboard/computer manual. Beef up RAM as much as possible. 
+
+When dealing with the motherboard, consider the following:
+
+* Motherboard form factor
+
+* Chipset
+
+* Whether the CPU is included or needs to be purchased separately
+
+* CPU size
+
+* Motherboard socket size
+
+* Nanotechnology used with the processor and/or chipset (14nm, 22nm, 32nm, 45nm, and so on)
+
+* CPU cooling
+
+* RAM
+
+* Number and type of input/output (I/O) ports
+
+* Traditional BIOS or UEFI (replacement for traditional BIOS)
+
+# Power Supply and Case Design
