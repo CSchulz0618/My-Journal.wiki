@@ -192,3 +192,49 @@ When dealing with the motherboard, consider the following:
 * Traditional BIOS or UEFI (replacement for traditional BIOS)
 
 # Power Supply and Case Design
+
+When selecting a power supply, it is all about the size (form factor), total wattage for specific voltage levels, number of connectors, and power efficiency.
+
+When replacing, upgrading, or purchasing a power supply, consider the following:
+
+* Enough power cables for video cards
+
+* Number and type of power cables (SATA, Molex, PCIe, and fan)
+
+* Form factor
+
+* Wattage for the 12-volt line
+
+* Total wattage—use an online power-use calculator
+
+* Quietness
+
+* Mean time between failures (MTBF)
+
+* Overvoltage, overcurrent, undervoltage, and short-circuit protection
+
+* Warranty
+
+Keep in mind that the power supply and the case (and the motherboard, too) have to be the same form factor. Some cases accept multiple motherboard form factors. Most cases have at least two locations for fans—one at the front of the case and one at the rear. Fans tend to come in 40-, 60-, 80-, 90-, 92-, 120-, or 140-mm sizes.
+
+Look for the following key features in a new case:
+
+* Size (ATX, micro-ATX, BTX, ITX, mini-ITX, and so on), type (desktop, tower, or all-in-one), and physical dimensions
+
+* Number and type of front panel ports
+
+* Number and placement of fans
+
+* Cable management
+
+* Number of expansion slots (need to match or come close to how many are on the motherboard)
+
+* Number and type of accessible drive bays including internal or external
+
+* Outside texture and design (metal, aluminum, plastic, acrylic, see-through)
+
+* Ease of cover removal
+
+* Method of securing expansion cards (screw, plastic tab, and single plastic bar)
+
+* Ability to lock case panels to deter entry
