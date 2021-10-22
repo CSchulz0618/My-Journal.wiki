@@ -31,3 +31,11 @@ Parallel transmission is used when:
 * a large amount of data is being sent;
 * the data being sent is time-sensitive;
 * and the data needs to be sent quickly.
+
+A scenario where parallel transmission is used to send data is video streaming.
+
+Sources:
+
+[https://www.geeksforgeeks.org/difference-between-serial-and-parallel-transmission/](https://www.geeksforgeeks.org/difference-between-serial-and-parallel-transmission/)
+
+[https://www.quantil.com/content-delivery-insights/content-acceleration/data-transmission/](https://www.quantil.com/content-delivery-insights/content-acceleration/data-transmission/)
