@@ -1,40 +1,40 @@
 ### Commands
 
-Change Directories - cd
+cd - Change Directories
 
-List Contents - ls
+ls - List Contents
 
-Rename or Move Files - mv
+mv - Rename or Move Files 
 
-Shortcut to bring up Terminal - Ctrl-Alt-T
+pwd - print working directory
 
-print working directory - pwd
+cd home - go to home directory
 
-go to home directory - cd home
-
-Reminds you of the Username - whoami
+whoami - Reminds you of the Username
 
 mkdir - tries to find tmp directory inside working directory (stands for "make directory")
 
-Prints back what is said again - echo
+echo - Prints back what is said again
 
-check contents in a file - cat
+cat - check contents in a file
 
-remove a file - rm
+rm - remove a file
 
-remove a directory - rmdir
+rmdir - remove a directory
 
-word count - wc
+wc - word count
 
 sudo - switch user and do this command
 
 su - switch user
 
-Prints back what is said again - echo
+echo- Prints back what is said again
 
-check contents in a file - cat
+cat - check contents in a file
 
 ### Other Stuff
+Shortcut to bring up Terminal - Ctrl-Alt-T
+
 / - starts from root directory
 
 ~ - starts you from home directory
