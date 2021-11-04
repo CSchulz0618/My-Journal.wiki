@@ -1,4 +1,3 @@
-# Linux
 ## Commands
 
 cd - Change Directories
@@ -35,8 +34,14 @@ cat - check contents in a file
 
 man - tells you what a command does
 
-### Other Stuff
+### Shortcuts
 Shortcut to bring up Terminal - Ctrl-Alt-T
+
+Shortcut to close Terminal - Ctrl-Shift-Q
+
+Close Stuff in Terminal - Ctrl + C
+
+## Other Stuff
 
 / - starts from root directory
 
