@@ -32,6 +32,8 @@ echo- Prints back what is said again
 
 cat - check contents in a file
 
+man - tells you what a command does
+
 ### Other Stuff
 Shortcut to bring up Terminal - Ctrl-Alt-T
 
