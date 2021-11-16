@@ -34,6 +34,13 @@ cat - check contents in a file
 
 man - tells you what a command does
 
+## Vi
+:wq - save and quit
+
+:q - quit
+
+i - insert
+
 ### Shortcuts
 Shortcut to bring up Terminal - Ctrl-Alt-T
 
