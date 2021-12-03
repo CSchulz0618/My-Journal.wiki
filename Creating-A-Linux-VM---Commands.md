@@ -34,6 +34,11 @@ cat - check contents in a file
 
 man - tells you what a command does
 
+chmod - Allows you set the permissions of files and directories.
+
+chown/chgrp - Allows you to change the owner/group associations of files and directories.
+
+
 ## Vi
 :wq - save and quit
 
