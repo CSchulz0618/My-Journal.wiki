@@ -1,1 +1,1 @@
-Welcome to my wiki, I will be using it to write down notes within my years of learning System Fundamentals and other things that could be more advanced!
+Welcome to my wiki, I will be using it to write down notes within my years of learning Fundamentals and other things that could be more advanced!
